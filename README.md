@@ -51,6 +51,7 @@ A star-schema approach was used in Power BI, with `Fact_Appointment` at the cent
 - `Dim_Date[DateKey]` → `Fact_Appointment[DateKey]`
 
 All dimension-to-fact relationships use a one-to-many structure.
+![Healthcare Appointment Data Model](documentation/data_model.png)
 
 ---
 
